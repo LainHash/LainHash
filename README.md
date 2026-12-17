@@ -21,9 +21,7 @@ A multi-branch restaurant chain management system.
 - **Services:** Neon, Cloudinary, SePay, MailKit, Docker, Render
 - **Highlights:** nearest-branch search by GPS, per-branch menu, pricing and stock status
 
-🔗 [Source code](LINK_REPO) · [Live demo](LINK_DEMO)
-
 ## 📫 Contact
 
-- Email: EMAIL_CUA_BAN
-- LinkedIn: LINK_LINKEDIN
+- Email: chiyomiziwari@gmail.com
+- LinkedIn: [LINK_LINKEDIN](https://www.linkedin.com/in/ha-tran-ngoc-553162452/)
