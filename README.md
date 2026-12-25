@@ -24,4 +24,4 @@ A multi-branch restaurant chain management system.
 ## 📫 Contact
 
 - Email: chiyomiziwari@gmail.com
-- LinkedIn: [LINK_LINKEDIN](https://www.linkedin.com/in/ha-tran-ngoc-553162452/)
+- LinkedIn: [linkedin.com/in/ha-tran-ngoc-553162452](https://www.linkedin.com/in/ha-tran-ngoc-553162452/)
